@@ -156,7 +156,7 @@
       <ul>
         <li><strong>Un résumé par jour</strong>, sans ton compte ni aucun identifiant de ton téléphone : la date, la version de l'appli, le modèle d'iPhone, la version d'iOS, et des nombres (ouvertures, sessions, offres lues, offres mal lues, verdicts, lectures coupées, pubs vues ou refusées). Il est gardé 400 jours.</li>
         <li><strong>Les rapports de plantage</strong>, envoyés à Sentry (serveurs dans l'Union européenne) : le type d'erreur, l'endroit du code, la version de l'appli, le modèle d'iPhone et la version d'iOS. Jamais le texte lu à l'écran, une image, une position, une adresse, un nom de resto, un montant, ton domicile, ton nom ou ton e-mail. Tout est filtré dans l'appli avant l'envoi.</li>
-        <li><strong>« Signaler un problème »</strong> envoie ton message, sans ton compte. Ton journal de lecture n'est joint que si tu coches la case : des heures, des verdicts et des temps de réponse, sans prix, sans km, sans adresse ni nom de resto. Le signalement est enregistré chez Supabase, et une copie nous est envoyée par e-mail (service Resend).</li>
+        <li><strong>« Signaler un problème »</strong> envoie ton message, sans ton compte. Ton journal de lecture n'est joint que si tu coches la case : des heures, des verdicts et des temps de réponse, sans prix, sans km, sans adresse ni nom de resto. Le signalement est enregistré chez Supabase.</li>
       </ul>
 
       <h2 id="pub">6. La pub (Google AdMob)</h2>
@@ -181,17 +181,17 @@
           <tr><td>IGN – Géoplateforme</td><td>Trouver l'adresse d'un resto absent de nos listes (section 4.3)</td><td>Le point du resto, envoyé par notre serveur (pas par ton téléphone)</td></tr>
           <tr><td>Ville de Paris (données ouvertes)</td><td>La liste des toilettes et fontaines de Paris, pour la carte</td><td>Rien de plus qu'un téléchargement (l'adresse IP, comme pour toute page web)</td></tr>
           <tr><td>Expo (EAS Update)</td><td>Les mises à jour de l'appli</td><td>La version de l'appli et des infos techniques du téléphone, l'adresse IP</td></tr>
-          <tr><td>Resend</td><td>Nous transmettre tes signalements par e-mail</td><td>Le contenu du signalement (section 5)</td></tr>
+          <tr><td>Brevo (société française)</td><td>Envoyer les e-mails de ton compte : le code de confirmation à l'inscription, le code « mot de passe oublié » et, pour un compte inactif, l'avertissement avant sa suppression (section 9)</td><td>Ton adresse e-mail seulement, pour t'envoyer ces messages</td></tr>
         </table>
       </div>
       <p>Si tu touches « Google Maps » ou « Waze » pour un itinéraire, l'appli choisie s'ouvre avec la destination, et ses propres règles s'appliquent.</p>
-      <p>Certains de ces services (Google, Apple, Expo, Resend) peuvent traiter des données hors de l'Union européenne, notamment aux États-Unis. Ces transferts sont encadrés par les garanties prévues par le RGPD (cadre de protection des données UE–États-Unis ou clauses contractuelles types de la Commission européenne).</p>
+      <p>Certains de ces services (Google, Apple, Expo) peuvent traiter des données hors de l'Union européenne, notamment aux États-Unis. Ces transferts sont encadrés par les garanties prévues par le RGPD (cadre de protection des données UE–États-Unis ou clauses contractuelles types de la Commission européenne).</p>
 
       <h2 id="durees">8. Combien de temps c'est gardé</h2>
       <div class="tableau">
         <table>
           <tr><th>Données</th><th>Durée</th></tr>
-          <tr><td>Compte, sessions, courses, revenus, déclarations, réglages, photo, « Idées ou problèmes »</td><td>Jusqu'à la suppression de ton compte</td></tr>
+          <tr><td>Compte, sessions, courses, revenus, déclarations, réglages, photo, « Idées ou problèmes »</td><td>Jusqu'à la suppression de ton compte, ou 3 ans sans utilisation (section 9)</td></tr>
           <tr><td>Temps d'attente, abandons, noms de restos signalés</td><td>90 jours</td></tr>
           <tr><td>Avis sur les lieux</td><td>Rattachés à ton compte 90 jours au plus, puis seulement un total sans compte</td></tr>
           <tr><td>Fiches de restos absents de nos listes, et leurs adresses</td><td>Jusqu'à 1 an sans passage</td></tr>
@@ -205,6 +205,7 @@
       <h2 id="suppression">9. Supprimer ton compte</h2>
       <p>Dans l'appli, Profil › « Supprimer mon compte » efface tout, d'un coup et pour de bon : ton compte, tes sessions, tes courses, tes revenus, tes déclarations, tes avis sur les lieux, ta photo et tes « Idées ou problèmes ».</p>
       <p>Seuls tes temps d'attente, tes abandons, tes noms de restos signalés, les fiches de restos créées et les adresses proposées restent, mais <strong>deviennent anonymes</strong> : le lien avec ton compte est effacé, et plus rien ne permet de savoir qu'ils viennent de toi. Ils sont ensuite supprimés au bout de leur durée normale (section 8).</p>
+      <p><strong>Compte inactif :</strong> si tu n'utilises pas Camarade pendant 3 ans (ni connexion, ni ouverture de l'appli avec Internet), ton compte est supprimé automatiquement, de la même façon. Tu reçois un e-mail 30 jours avant : il suffit d'ouvrir l'appli pour le garder.</p>
       <p>Les signalements (section 5) sont envoyés sans compte : on ne peut donc pas les retrouver pour les effacer, mais ils ne disent pas qui tu es. Les données gardées sur ton téléphone sont effacées quand tu supprimes l'appli.</p>
 
       <h2 id="droits">10. Tes droits</h2>
