@@ -68,6 +68,14 @@
         <li>Camarade n'a pas accès à tes autres applis, à tes messages ni à tes photos. L'appli n'accepte ni ne refuse jamais une offre à ta place.</li>
       </ul>
 
+      <h3 id="android">Sur Android (version pas encore disponible)</h3>
+      <ul>
+        <li>Camarade utilise la capture d'écran d'Android. Android te demande ton accord <strong>à chaque fois</strong>, et une icône reste visible dans la barre d'état tant que la lecture tourne. Camarade n'utilise pas les services d'accessibilité.</li>
+        <li>Le texte est lu <strong>sur le téléphone</strong> par ML Kit, un outil de Google intégré à l'appli (rien n'est téléchargé). D'après Google, ML Kit n'envoie ni les images ni le texte lu. Comme sur iPhone, <strong>aucune image n'est enregistrée ni envoyée</strong>, et le texte lu est oublié tout de suite.</li>
+        <li>Google a prévu que ML Kit envoie des statistiques techniques : le modèle et la version d'Android du téléphone, le nom et la version de l'appli, des temps de calcul, des codes d'erreur et un identifiant propre à l'installation (qui ne sert pas à t'identifier). Jamais d'image, de texte, de position ni ton identité. <strong>Camarade coupe cet envoi</strong> dans l'appli. Nous le vérifions sur un vrai téléphone avant la sortie : si une partie ne pouvait pas être coupée, cette page le dira avant que l'appli Android soit disponible.</li>
+        <li>Le verdict s'affiche dans une petite bulle par-dessus l'appli de livraison, seulement si tu donnes l'autorisation « Afficher par-dessus d'autres applis ». Elle ne lit rien et n'envoie rien.</li>
+      </ul>
+
       <h3>Ta position (GPS)</h3>
       <ul>
         <li>Le GPS ne tourne que pendant une session (pour compter tes km et ta vitesse moyenne, même téléphone dans la poche) et pendant la lecture des offres (pour la distance jusqu'au resto). Il s'arrête ensuite.</li>
@@ -177,6 +185,7 @@
           <tr><td>Sentry (Union européenne)</td><td>Rapports de plantage, si « Aider à améliorer Camarade » est activé</td><td>Voir section 5</td></tr>
           <tr><td>Google AdMob</td><td>La pub facultative</td><td>Voir section 6</td></tr>
           <tr><td>Apple (Plans)</td><td>Trouver un resto absent de nos listes ; l'adresse d'un lieu de la carte quand tu touches « Y aller »</td><td>Seulement le texte « nom du resto, ville », ou les coordonnées du lieu public. Jamais ta position ni ta zone</td></tr>
+          <tr><td>Google ML Kit (version Android, pas encore disponible)</td><td>Lire le texte des offres, sur le téléphone</td><td>Ni image ni texte. Des statistiques techniques prévues par Google, que Camarade coupe (section 2, « Sur Android »)</td></tr>
           <tr><td>Photon (Komoot, données OpenStreetMap)</td><td>Trouver un resto par son nom, s'il n'est pas dans la liste du téléphone</td><td>Le nom du resto et un code postal ou une ville</td></tr>
           <tr><td>IGN – Géoplateforme</td><td>Trouver l'adresse d'un resto absent de nos listes (section 4.3)</td><td>Le point du resto, envoyé par notre serveur (pas par ton téléphone)</td></tr>
           <tr><td>Ville de Paris (données ouvertes)</td><td>La liste des toilettes et fontaines de Paris, pour la carte</td><td>Rien de plus qu'un téléchargement (l'adresse IP, comme pour toute page web)</td></tr>
