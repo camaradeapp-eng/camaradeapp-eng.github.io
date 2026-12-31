@@ -20,7 +20,7 @@
 
     <main class="document texte">
       <h1>Politique de confidentialité</h1>
-      <p class="maj">Appli Camarade (iPhone). Dernière mise à jour : 29 décembre 2026.</p>
+      <p class="maj">Appli Camarade (iPhone). Dernière mise à jour : 31 décembre 2026.</p>
 
       <div class="encadre">
         <p><strong>En bref</strong></p>
@@ -28,7 +28,7 @@
           <li>L'écran est lu <strong>sur ton téléphone</strong>. Les images et le texte lu ne sont jamais enregistrés ni envoyés.</li>
           <li>Ta position GPS, ton domicile et les adresses de tes clients <strong>restent sur ton téléphone</strong>. Une seule exception, décrite en <a href="#fiches">section 4.3</a> : la position d'un resto inconnu de nos listes, prise au « Vous y êtes ».</li>
           <li>Tes sessions, tes courses et tes gains sont enregistrés avec ton compte, et toi seul peux les voir.</li>
-          <li>Les temps d'attente aux restos sont partagés <strong>sans dire qui tu es</strong>, pour aider tous les livreurs.</li>
+          <li>Les temps d'attente aux restos et les zones des offres (pour une future carte) sont partagés <strong>sans dire qui tu es</strong>, pour aider tous les livreurs.</li>
           <li>La pub vient de Google AdMob. Camarade ne donne jamais à Google ta position, tes offres, tes gains ni ton compte.</li>
           <li>Tu peux supprimer ton compte depuis l'appli, à tout moment.</li>
         </ul>
@@ -124,8 +124,8 @@
 
       <h2 id="partage">4. Ce qui est partagé entre livreurs</h2>
       <p>Ces fonctions sont <strong>toujours actives</strong>, comme sur Waze : c'est le principe même de l'appli. Elles ne dépendent ni du réglage « Aider à améliorer Camarade », ni de la pub. Personne ne peut lire les envois d'un livreur : l'appli ne reçoit que des résultats communs (des médianes, des nombres de passages, des noms confirmés), les mêmes pour tout le monde.</p>
-      <p><strong>Jamais dans ces partages :</strong> ta position GPS (sauf l'exception de la section 4.3), ton domicile, l'adresse ou la ville d'un client, les prix, tes gains, ton nom ou ton e-mail.</p>
-      <p><strong>Pourquoi on a le droit</strong> (base légale) : notre intérêt légitime à fournir à tous les livreurs des temps d'attente et des restos à jour, avec un minimum de données.</p>
+      <p><strong>Jamais dans ces partages :</strong> ta position GPS (sauf l'exception de la section 4.3), ton domicile, l'adresse ou la ville d'un client, tes gains, ton nom ou ton e-mail. Le seul prix partagé est le montant arrondi d'une offre, sans compte (section 4.6).</p>
+      <p><strong>Pourquoi on a le droit</strong> (base légale) : notre intérêt légitime à fournir à tous les livreurs des temps d'attente, des restos à jour et, bientôt, une carte des zones où il y a le plus d'offres, avec un minimum de données.</p>
 
       <h3>4.1 Les temps d'attente aux restos</h3>
       <p>Pour chaque attente mesurée (du « Vous y êtes » à la prise en charge), Camarade envoie seulement :</p>
@@ -134,6 +134,7 @@
         <li>la durée en minutes, le créneau (midi, après-midi, soir), semaine ou week-end, et le jour (jamais l'heure exacte).</li>
       </ul>
       <p>La ville du resto vient de l'offre, ou du resto retrouvé, ou sinon de la commune où tu te trouves au « Vous y êtes ». Dans ce cas, ta position est changée en nom de commune sur ton téléphone, et seul ce nom part.</p>
+      <p>Si ton téléphone est verrouillé pendant l'attente, iOS coupe la lecture de l'écran. La fin de l'attente est alors le moment où tu repars du resto, vu par le GPS de ta session, <strong>sur ton téléphone</strong> : le point du resto et tes positions restent en mémoire et sont oubliés, seule la durée part.</p>
       <p>L'envoi est rattaché à ton compte seulement pour limiter le nombre d'envois (100 par jour) et compter combien de livreurs différents ont confirmé un resto. Les passages sont supprimés après 90 jours.</p>
       <p>À savoir : comme l'attente est mesurée dans un resto, un passage dit indirectement qu'un livreur était à ce resto à ce créneau. C'est pourquoi personne, même pas les autres livreurs, ne peut lire les passages d'un compte.</p>
 
@@ -157,6 +158,17 @@
 
       <h3>4.5 Tes avis sur les lieux (toilettes, eau)</h3>
       <p>Quand tu réponds à « Les toilettes marchaient ? » ou que tu signales un lieu, Camarade envoie le lieu (ses coordonnées, arrondies à environ 10 m : celles du lieu, pas les tiennes), ton avis et le jour. L'avis est rattaché à ton compte 90 jours au plus, pour qu'il n'y en ait qu'un par lieu. Ensuite, il ne reste qu'un total, sans compte.</p>
+
+      <h3 id="zones">4.6 Les zones des offres (future carte chaude)</h3>
+      <p>Pour préparer une carte des zones où il y a le plus d'offres, par créneau (elle n'est pas encore affichée : pour l'instant, on récolte seulement), Camarade envoie, pour chaque offre lue pendant une session (Uber Eats ou Deliveroo), <strong>seulement</strong> :</p>
+      <ul>
+        <li>la zone du resto : une case d'environ 500 m, calculée sur ton téléphone à partir du resto de l'offre (jamais ta position, jamais ton domicile, jamais l'adresse ni la ville du client). Si le resto n'est pas situé, rien n'est envoyé ;</li>
+        <li>le créneau (une tranche de 30 minutes) et le jour de la semaine (jamais la date ni l'heure exacte) ;</li>
+        <li>la plateforme, le montant arrondi à 0,50 € et les km arrondis à 0,5 km.</li>
+      </ul>
+      <p><strong>Sans compte :</strong> aucune colonne de compte, aucun identifiant de ton téléphone. On ne peut pas savoir quel livreur a envoyé quelle offre. Les offres partent par groupes, mélangées. Contre les abus, le serveur compte seulement combien d'envois ton compte fait dans la journée (ton compte, la date et ce nombre), effacé chaque nuit.</p>
+      <p>À savoir : une offre arrive pour un resto proche de toi. La zone dit donc indirectement qu'un livreur était dans ce coin à ce créneau. C'est pourquoi rien n'est rattaché à ton compte, et la carte ne montrera une zone que si elle a <strong>au moins 5 offres</strong>.</p>
+      <p>Les offres sont supprimées après 60 jours. Avant, elles sont ajoutées à un résumé par zone, jour de la semaine, créneau et plateforme (nombre d'offres, montant moyen, km moyen), qui ne contient aucune offre et peut rester.</p>
 
       <h2 id="ameliorer">5. « Aider à améliorer Camarade »</h2>
       <p>Ce réglage est activé au départ. Tu peux l'éteindre à tout moment dans Profil › Ton avis. Éteint, plus rien de cette section n'est envoyé. Les fonctions partagées de la section 4, elles, continuent.</p>
@@ -203,6 +215,7 @@
           <tr><th>Données</th><th>Durée</th></tr>
           <tr><td>Compte, sessions, courses, revenus, déclarations, réglages, photo, « Idées ou problèmes »</td><td>Jusqu'à la suppression de ton compte, ou 3 ans sans utilisation (section 9)</td></tr>
           <tr><td>Temps d'attente, abandons, noms de restos signalés</td><td>90 jours</td></tr>
+          <tr><td>Zones des offres (section 4.6)</td><td>60 jours, puis seulement un résumé sans aucune offre</td></tr>
           <tr><td>Avis sur les lieux</td><td>Rattachés à ton compte 90 jours au plus, puis seulement un total sans compte</td></tr>
           <tr><td>Fiches de restos absents de nos listes, et leurs adresses</td><td>Jusqu'à 1 an sans passage</td></tr>
           <tr><td>Résumé quotidien (section 5)</td><td>400 jours</td></tr>
@@ -216,6 +229,7 @@
       <p>Dans l'appli, Profil › « Supprimer mon compte » efface tout, d'un coup et pour de bon : ton compte, tes sessions, tes courses, tes revenus, tes déclarations, tes avis sur les lieux, ta photo et tes « Idées ou problèmes ».</p>
       <p>Seuls tes temps d'attente, tes abandons, tes noms de restos signalés, les fiches de restos créées et les adresses proposées restent, mais <strong>deviennent anonymes</strong> : le lien avec ton compte est effacé, et plus rien ne permet de savoir qu'ils viennent de toi. Ils sont ensuite supprimés au bout de leur durée normale (section 8).</p>
       <p><strong>Compte inactif :</strong> si tu n'utilises pas Camarade pendant 3 ans (ni connexion, ni ouverture de l'appli avec Internet), ton compte est supprimé automatiquement, de la même façon. Tu reçois un e-mail 30 jours avant : il suffit d'ouvrir l'appli pour le garder.</p>
+      <p>Les zones des offres (section 4.6) ne sont jamais rattachées à ton compte : il n'y a rien à effacer, et rien ne dit qu'elles viennent de toi.</p>
       <p>Les signalements (section 5) sont envoyés sans compte : on ne peut donc pas les retrouver pour les effacer, mais ils ne disent pas qui tu es. Les données gardées sur ton téléphone sont effacées quand tu supprimes l'appli.</p>
 
       <h2 id="droits">10. Tes droits</h2>
